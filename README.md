@@ -1,68 +1,44 @@
 <p align="center">
-  <img src="docs/assets/icon.png" alt="Alpha Premier Realty Branding Studio" width="120" height="120" />
+  <img src="docs/assets/icon.png" width="112" alt="Alpha Premier Branding Studio icon" />
 </p>
 
-<h1 align="center">Alpha Premier Realty Branding Studio</h1>
+<h1 align="center">Alpha Premier Branding Studio</h1>
 
 <p align="center">
-  <strong>The native desktop studio for luxury real estate branding, on Windows and Mac.</strong><br/>
-  Watermark property photos. Interactive crop & align. Batch processing. 100% offline & local.<br/>
-  C# / .NET 8 WPF on Windows · Swift / SwiftUI on macOS.
-</p>
-
-<p align="center">
-  <a href="https://github.com/Deign86/Alpha_Branding/releases">
-    <img src="https://img.shields.io/github/downloads/Deign86/Alpha_Branding/total?style=flat&color=C5A059" alt="Downloads" />
-  </a>
-  <a href="https://github.com/Deign86/Alpha_Branding/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Deign86/Alpha_Branding?style=flat&color=C5A059" alt="Release" />
-  </a>
-  <a href="https://github.com/Deign86/Alpha_Branding/stargazers">
-    <img src="https://img.shields.io/github/stars/Deign86/Alpha_Branding?style=flat&color=C5A059" alt="Stars" />
-  </a>
-  <a href="https://github.com/Deign86/Alpha_Branding/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/Deign86/Alpha_Branding?style=flat" alt="License" />
-  </a>
-  <a href="https://github.com/Deign86/Alpha_Branding/actions/workflows/release.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/Deign86/Alpha_Branding/release.yml?branch=main&style=flat&label=build" alt="CI Build" />
-  </a>
+  <strong>The desktop app that puts the Alpha Premier frame on property photos and videos.</strong><br />
+  Crop, align and brand a whole batch, all on your own computer.
 </p>
 
 <p align="center">
-  <a href="#what-is-alpha-branding-studio">Overview</a> •
-  <a href="#download">Download</a> •
-  <a href="#features">Features</a> •
-  <a href="#technology-stack">Tech Stack</a> •
-  <a href="#silent-rmm-deployment">Enterprise / RMM</a> •
-  <a href="#auto-update-system">Auto-Updates</a> •
-  <a href="#build-and-test">Build & Test</a> •
-  <a href="#repository-layout">Architecture</a>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="docs/assets/app-screenshot-main.png" alt="Alpha Premier Realty Branding Studio Main Screen" width="800" />
+  <a href="https://github.com/Deign86/Alpha_Branding/releases/latest"><img src="https://img.shields.io/github/v/release/Deign86/Alpha_Branding?style=flat-square&color=C6A254&labelColor=151613&label=version" alt="Latest release" /></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%C2%B7%20macOS-C6A254?style=flat-square&labelColor=151613" alt="platform Windows · macOS" />
+  <img src="https://img.shields.io/badge/.NET-8%20WPF-C6A254?style=flat-square&labelColor=151613" alt=".NET 8 WPF" />
+  <img src="https://img.shields.io/badge/Swift-SwiftUI-C6A254?style=flat-square&labelColor=151613" alt="Swift SwiftUI" />
+  <img src="https://img.shields.io/badge/processing-100%%20local-C6A254?style=flat-square&labelColor=151613" alt="100% local processing" />
+  <img src="https://img.shields.io/badge/license-MIT-C6A254?style=flat-square&labelColor=151613" alt="license MIT" />
 </p>
 
 <p align="center">
-  <em>Dark Gold Luxury theme with staged property media, layout controls, and branding engine</em>
+  <a href="#overview">Overview</a> ·
+  <a href="#download">Download</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#self-updating">Updates</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
+  <a href="#development">Development</a> ·
+  <a href="#the-apg-systems">APG systems</a>
 </p>
-
-<br/>
 
 <p align="center">
-  <img src="docs/assets/app-screenshot-crop-editor.png" alt="Crop & Alignment Studio" width="800" />
+  <img src="docs/assets/app-screenshot-main.png" width="800" alt="Branding Studio main window with sample property photos" />
 </p>
 
 <p align="center">
-  <img src="docs/assets/app-screenshot-results.png" alt="Branded Output Gallery" width="800" />
+  <em>The main window with a batch ready to brand. Every screenshot uses drawn sample photos.</em>
 </p>
 
-<br/>
+---
 
-
-## What is Alpha Branding Studio?
+## Overview
 
 Alpha Premier Realty Branding Studio is a **high-performance native desktop application for Windows and macOS** designed specifically for real estate media teams, brokers, and photographers. Originally conceived as a lightweight browser tool, it has been fully refactored and engineered into a robust C# / .NET 8 WPF application, with a native SwiftUI Mac app producing identical output. Neither uses a browser shell, Electron, or webview.
 
@@ -78,8 +54,6 @@ The application applies the official Alpha Premier Realty luxury gold branding f
 - **Authenticode Auto-Updates (Windows)** — Checks for new GitHub releases silently in the background, verifies digital signatures to prevent tampering, and displays a rich markdown changelog.
 - **Enterprise & RMM Deployment (Windows)** — Includes a dedicated unattended PowerShell script (`Install.ps1`) engineered for Action1 RMM, Microsoft Intune, and CI/CD runners.
 
----
-
 ## Download
 
 | Package | Platform | Format | Description |
@@ -92,7 +66,7 @@ The application applies the official Alpha Premier Realty luxury gold branding f
 
 > **[Download the latest release binaries →](https://github.com/Deign86/Alpha_Branding/releases/latest)**
 
-### Installer Characteristics
+### Installer characteristics
 
 - Requires **no separate .NET Desktop Runtime** installation (fully self-contained).
 - Installs into `%LOCALAPPDATA%\Alpha Premier Realty\Branding Studio`.
@@ -104,7 +78,7 @@ The application applies the official Alpha Premier Realty luxury gold branding f
 Alpha.Branding.Setup.exe --uninstall
 ```
 
-### Mac App
+### Mac app
 
 - Same workflow and output as Windows: 1200×1000 JPEGs, portrait pairing, crop editor with pixelate, templates, ZIP export.
 - Videos: MP4, MOV and M4V (WMV, AVI, MKV and WEBM are Windows-only).
@@ -112,11 +86,13 @@ Alpha.Branding.Setup.exe --uninstall
 - Custom templates are stored in `~/Library/Application Support/Alpha Premier Realty/Branding Studio/Templates`.
 - Updates itself: it checks for a new release at launch and every 8 hours, or on demand from **Alpha Branding Studio › Check for Updates…**. Versions before 2.8.0 have no updater, so install 2.8.0 once from the releases page.
 
----
-
 ## Features
 
-### Interactive Crop & Alignment Studio
+### Interactive crop and alignment studio
+
+<p align="center">
+  <img src="docs/assets/app-screenshot-crop-editor.png" width="800" alt="Crop and alignment editor" />
+</p>
 
 Fine-tune every photo before watermarking with the built-in Crop Editor:
 
@@ -130,14 +106,22 @@ Fine-tune every photo before watermarking with the built-in Crop Editor:
 | **Pixelate** | Click & Drag | Hide phone numbers on tarps and signs, house numbers, plates or faces; a bigger brush makes bigger squares |
 | **Reset Crop** | One-Click Button | Restores default geometry and alignment instantly |
 
-### Smart Layout Modes
+### Branded results
+
+<p align="center">
+  <img src="docs/assets/app-screenshot-results.png" width="800" alt="Gallery of branded photos, ready to save or export" />
+</p>
+
+Each branded photo can be previewed, saved or cropped again, and the whole batch exports as one ZIP.
+
+### Smart layout modes
 
 | Layout Mode | Description | Ideal For |
 | :--- | :--- | :--- |
 | **Combine Pairs** | Automatically stages portrait photographs in side-by-side pairs within a single 6:5 branding frame | Dual room perspectives, detail vignettes, portrait pairs |
 | **Separate All** | Treats each photograph as an independent watermarked item | Standard landscape listings, wide exterior shots |
 
-### High-DPI Responsive Engine
+### High-DPI layout
 
 The application layout dynamically adapts across standard and high-density monitors:
 
@@ -149,12 +133,10 @@ The application layout dynamically adapts across standard and high-density monit
 | **175% / 200% DPI** | 960×540 / 480px height | Minimum floor enforcement (`840×480`) ensuring zero obscured buttons |
 
 <p align="center">
-  <img src="docs/assets/app-screenshot-highdpi.png" alt="150% High DPI Responsive Layout" width="800" />
+  <img src="docs/assets/app-screenshot-highdpi.png" width="800" alt="The main window at 150% scaling" />
 </p>
 
----
-
-## Silent RMM Deployment (`Install.ps1`)
+## Silent RMM deployment
 
 For automated enterprise rollout via **Action1 RMM**, **Microsoft Intune**, or headless CI/CD runners:
 
@@ -172,21 +154,19 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 `
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 -Uninstall
 ```
 
-### Parameter Reference
+### Parameter reference
 
 - `-DownloadUrl <string>`: Automatically fetches the installer binary if not present locally.
 - `-AllUsers`: Configures system-wide start shortcuts for all users on the workstation.
 - `-CreateDesktopShortcut`: Places an Alpha Premier branding shortcut directly on the desktop.
 - `-Uninstall`: Silently removes binaries, shortcuts, and registry entries.
 
----
-
-## Auto-Update System
+## Self-updating
 
 Alpha Premier Realty Branding Studio features a native auto-updater connecting to the GitHub Releases API, on Windows and Mac:
 
 <p align="center">
-  <img src="docs/assets/app-screenshot-update-dialog.png" alt="In-App Auto-Update Dialog" width="600" />
+  <img src="docs/assets/app-screenshot-update-dialog.png" width="600" alt="The update dialog" />
 </p>
 
 - **Update Triggers:**
@@ -207,9 +187,7 @@ Alpha Premier Realty Branding Studio features a native auto-updater connecting t
     [Environment]::SetEnvironmentVariable("ALPHA_BRANDING_DISABLE_AUTO_UPDATE", "1", "Machine")
     ```
 
----
-
-## Technology Stack
+## Tech stack
 
 ### Windows
 
@@ -229,16 +207,14 @@ Alpha Premier Realty Branding Studio features a native auto-updater connecting t
 - **Packaging:** `ditto` ZIP export; `pkgbuild` installer
 - **Test Suite:** `macos/test.sh` engine checks on generated photos and videos (planner, layout, overlay, pan, rotation, pixelate marks, video framing)
 
----
-
-## Build and Test
+## Development
 
 ### Prerequisites (Windows app)
 
 - Windows 10 (1809+) or Windows 11
 - [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 
-### Restore, Build, Test & Format
+### Restore, build, test and format
 
 ```powershell
 # Restore dependencies
@@ -254,13 +230,13 @@ dotnet test Alpha_Branding.sln --configuration Release --no-build
 dotnet format Alpha_Branding.sln --verify-no-changes --no-restore
 ```
 
-### Run Locally
+### Run locally
 
 ```powershell
 dotnet run --project src/Alpha.Branding/Alpha.Branding.csproj
 ```
 
-### Build Packaged Installer
+### Build the installer
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass `
@@ -270,7 +246,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass `
 
 Output binary: `artifacts/Alpha.Branding.Setup.exe`
 
-### Mac App
+### Mac app build
 
 Needs only the Xcode Command Line Tools (`xcode-select --install`).
 
@@ -288,9 +264,7 @@ Output: `macos/build/Alpha Branding Studio.app`, `macos/build/Alpha.Branding-v<v
 
 Merging a pull request into `main` publishes a release with the Windows installer and portable zip and the Mac zip and `.pkg` (`.github/workflows/release.yml`). Its version is the last `v*` tag bumped by the merged pull request titles: `feat:` raises the minor version, `!` or `BREAKING CHANGE:` the major version, anything else the patch. To pick a version, raise `<Version>` in `src/Alpha.Branding/Alpha.Branding.csproj` in the pull request; a higher value there wins. Pushing a `v*` tag, or running the workflow by hand with a version, publishes exactly that version.
 
----
-
-## Automated Disk Cleanup (`Auto-Clean.ps1`)
+## Automated disk cleanup
 
 Keep repository footprint minimal by automatically pruning build artifacts (`bin/`, `obj/`, `artifacts/`, `TestResults/`):
 
@@ -311,9 +285,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Auto-Clean.ps1 -Force
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Auto-Clean.ps1 -InstallGitHook -ThresholdMB 300
 ```
 
----
-
-## Repository Layout
+## Repository layout
 
 ```text
 Alpha_Branding.sln
@@ -339,8 +311,22 @@ Alpha_Branding.sln
 └── Auto-Clean.ps1                   # Automated build artifact cleanup utility
 ```
 
----
-
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
+
+## The APG systems
+
+| System | What it is for |
+| --- | --- |
+| [Keystone](https://github.com/Deign86/apg-keystone) | The admin app: vouchers, funds, billing, directory and payroll |
+| [Alpha Premier Attendance](https://github.com/Deign86/alpha-premier-attendance) | The front desk RFID kiosk, live attendance and intern payroll |
+| **Alpha Premier Branding Studio** | Puts the Alpha Premier frame on property photos and videos |
+| [APG Onboard, Certify and Daily Progress](https://github.com/Deign86/apg-onboarding-system) | Intern records, certificates and the daily work log |
+
+---
+
+<p align="center">
+  <strong>Alpha Premier Group of Companies</strong><br />
+  <a href="https://github.com/Deign86/Alpha_Branding">Deign86/Alpha_Branding</a>
+</p>
