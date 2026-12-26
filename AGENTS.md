@@ -42,6 +42,12 @@ Do not add unrequested factories, wrappers, configuration layers, or scaffolding
 - Complete the requested implementation, validation, diff review, commit, push, and PR handoff rather than claiming partial setup.
 - Report actual commands and results, including warnings, package advisories, environment limitations, and residual risks.
 
+## End-to-end tests
+
+- Writing, running or debugging an end-to-end test follows `.agents/skills/e2e/SKILL.md`.
+- A new screen, button or flow in the Windows app gets a test in `tests/Alpha.Branding.Tests/UiAutomationTests.cs`; a bug fix gets the test that would have caught it.
+- The `build-test` check runs them on every pull request. Never skip one or add a fixed wait to get it green.
+
 ## Taste Skill
 
 - Project-wide UI and visual-design work must follow `.agents/skills/design-taste-frontend/SKILL.md` and `.agents/skills/redesign-existing-projects/SKILL.md`.

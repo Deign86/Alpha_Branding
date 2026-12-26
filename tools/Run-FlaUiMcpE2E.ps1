@@ -4,8 +4,8 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-$mcpPath = "C:\Users\Deign\Downloads\Alpha_Branding\tools\flaui-mcp\bin\FlaUI.Mcp.exe"
-$appPath = "C:\Users\Deign\Downloads\Alpha_Branding\src\Alpha.Branding\bin\$Configuration\net8.0-windows\Alpha.Branding.exe"
+$mcpPath = Join-Path $PSScriptRoot "flaui-mcp\bin\FlaUI.Mcp.exe"
+$appPath = Join-Path $PSScriptRoot "..\src\Alpha.Branding\bin\$Configuration\net8.0-windows\Alpha.Branding.exe"
 
 if (-not (Test-Path $mcpPath)) { throw "FlaUI MCP executable not found at $mcpPath" }
 if (-not (Test-Path $appPath)) { throw "App executable not found at $appPath" }
