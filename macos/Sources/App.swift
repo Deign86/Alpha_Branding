@@ -8,6 +8,7 @@ struct AlphaBrandingApp: App {
         Window("Alpha Premier Branding Studio", id: "main") {
             MainView()
                 .environmentObject(appDelegate.model)
+                .font(Theme.font(13))
                 .frame(minWidth: 960, minHeight: 700)
                 .preferredColorScheme(.dark)
         }

@@ -28,7 +28,7 @@ struct MainView: View {
         .background(Theme.background)
         .overlay {
             if model.isDragOver {
-                RoundedRectangle(cornerRadius: 16)
+                RoundedRectangle(cornerRadius: 12)
                     .strokeBorder(Theme.gold, style: StrokeStyle(lineWidth: 3, dash: [10, 6]))
                     .padding(8)
                     .allowsHitTesting(false)
@@ -68,17 +68,17 @@ private struct HeaderBar: View {
             VStack(alignment: .leading, spacing: 4) {
                 HStack(spacing: 10) {
                     (Text("ALPHA PREMIER ").foregroundColor(.white) + Text("| REALTY").foregroundColor(Theme.goldLight))
-                        .font(.system(size: 20, weight: .bold))
+                        .font(Theme.font(20, .semibold))
                     Badge("GROUP OF COMPANIES")
                 }
                 Text("Official Property Listing Watermarking & Studio Suite")
-                    .font(.system(size: 12, weight: .semibold))
+                    .font(Theme.font(12, .semibold))
                     .foregroundStyle(Theme.gold)
             }
             Spacer()
             HStack(spacing: 8) {
                 Circle().fill(Theme.gold).frame(width: 7, height: 7)
-                Text(model.selectionSummary).font(.system(size: 12, weight: .bold))
+                Text(model.selectionSummary).font(Theme.font(12, .semibold))
             }
             .padding(.horizontal, 14)
             .padding(.vertical, 8)
@@ -103,14 +103,14 @@ private struct ControlPanel: View {
                     FieldLabel("FILENAME PREFIX")
                     TextField("", text: $model.prefix)
                         .textFieldStyle(.plain)
-                        .font(.system(size: 13))
+                        .font(Theme.font(13))
                         .padding(8)
                         .frame(width: 210)
                         .background(RoundedRectangle(cornerRadius: 8).fill(Theme.input))
                         .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(Theme.border))
                         .disabled(model.isBusy)
                     (Text("Preview: ").foregroundColor(Theme.textMuted) + Text(model.patternPreview).foregroundColor(Theme.goldLight))
-                        .font(.system(size: 11, weight: .medium))
+                        .font(Theme.font(12, .medium))
                         .lineLimit(1)
                         .truncationMode(.middle)
                         .frame(width: 210, alignment: .leading)
@@ -134,7 +134,7 @@ private struct ControlPanel: View {
                         }
                     }
                     Text(model.activeTemplate?.dimensionsText ?? "")
-                        .font(.system(size: 11))
+                        .font(Theme.font(12))
                         .foregroundStyle(Theme.textMuted)
                 }
                 Spacer(minLength: 0)
@@ -142,7 +142,7 @@ private struct ControlPanel: View {
 
             HStack(spacing: 10) {
                 if let hint = model.applyHint {
-                    Text(hint).font(.system(size: 12, weight: .medium)).foregroundStyle(Theme.goldLight)
+                    Text(hint).font(Theme.font(12, .medium)).foregroundStyle(Theme.goldLight)
                 }
                 Spacer()
                 Button("APPLY BRANDING") { Task { await model.apply() } }
@@ -159,9 +159,9 @@ private struct ControlPanel: View {
             Rectangle().fill(Theme.border).frame(height: 1)
 
             HStack(spacing: 10) {
-                Text("STATUS:").font(.system(size: 12, weight: .bold)).foregroundStyle(Theme.gold)
+                Text("STATUS:").font(Theme.font(12, .semibold)).foregroundStyle(Theme.gold)
                 Text(model.status)
-                    .font(.system(size: 12, weight: .medium))
+                    .font(Theme.font(12, .medium))
                     .lineLimit(3)
                     .textSelection(.enabled)
                 Spacer()
@@ -185,7 +185,7 @@ private struct SectionHeader<Buttons: View>: View {
             HStack(spacing: 8) {
                 Circle().fill(Theme.gold).frame(width: 7, height: 7)
                 (Text(title).foregroundColor(Theme.goldLight).bold() + Text(" — \(detail)").foregroundColor(Theme.textSecondary))
-                    .font(.system(size: 12))
+                    .font(Theme.font(12))
             }
             HStack(spacing: 8) { buttons }
         }
@@ -233,9 +233,9 @@ private struct StagedCard: View {
         VStack(alignment: .leading, spacing: 10) {
             ThumbnailView(image: model.thumbnails[item.url], isVideo: item.kind == .video, duration: item.durationText)
             HStack {
-                Text(item.fileName).font(.system(size: 12, weight: .bold)).lineLimit(1).truncationMode(.middle)
+                Text(item.fileName).font(Theme.font(12, .semibold)).lineLimit(1).truncationMode(.middle)
                 Spacer()
-                Text(item.sizeText).font(.system(size: 11)).foregroundStyle(Theme.textMuted)
+                Text(item.sizeText).font(Theme.font(12)).foregroundStyle(Theme.textMuted)
             }
             HStack(spacing: 6) {
                 if !item.crop.isDefault { Badge("CROPPED (\(item.crop.zoomText))") }
@@ -263,7 +263,7 @@ private struct StagedCard: View {
                                 Button(candidate.fileName) { model.pair(item.url, with: candidate.url) }
                             }
                         } label: {
-                            Text("PAIR WITH…").font(.system(size: 11, weight: .bold))
+                            Text("PAIR WITH…").font(Theme.font(12, .semibold))
                         }
                         .menuStyle(.borderlessButton)
                         .padding(.vertical, 4)
@@ -323,7 +323,7 @@ private struct ResultCard: View {
                 .onTapGesture(perform: onPreview)
             HStack {
                 Text(result.fileName)
-                    .font(.system(size: 12, weight: .bold))
+                    .font(Theme.font(12, .semibold))
                     .foregroundStyle(Theme.goldLight)
                     .lineLimit(1)
                     .truncationMode(.middle)
@@ -374,7 +374,7 @@ struct ThumbnailView: View {
         .overlay(alignment: .bottomTrailing) {
             if isVideo && !duration.isEmpty {
                 Text(duration)
-                    .font(.system(size: 11, weight: .bold).monospacedDigit())
+                    .font(Theme.font(12, .semibold).monospacedDigit())
                     .padding(.horizontal, 6)
                     .padding(.vertical, 2)
                     .background(Capsule().fill(.black.opacity(0.7)))
@@ -397,9 +397,9 @@ private struct EmptyState: View {
                 .font(.system(size: 46))
                 .foregroundStyle(Theme.gold)
             Text("Drop property photos and videos here")
-                .font(.system(size: 18, weight: .bold))
+                .font(Theme.font(20, .semibold))
             Text("JPG, PNG, HEIC, WEBP and BMP photos, MP4 and MOV videos. Portrait shots are paired side by side automatically.")
-                .font(.system(size: 12))
+                .font(Theme.font(12))
                 .foregroundStyle(Theme.textMuted)
                 .multilineTextAlignment(.center)
             Button("SELECT MEDIA TO BEGIN") { model.selectMedia() }
@@ -408,7 +408,7 @@ private struct EmptyState: View {
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 70)
-        .background(RoundedRectangle(cornerRadius: 14).fill(Theme.surface))
-        .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.border, style: StrokeStyle(lineWidth: 1.5, dash: [8, 6])))
+        .background(RoundedRectangle(cornerRadius: 12).fill(Theme.surface))
+        .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(Theme.border, style: StrokeStyle(lineWidth: 1.5, dash: [8, 6])))
     }
 }

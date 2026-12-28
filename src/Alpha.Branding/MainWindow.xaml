@@ -7,7 +7,7 @@
         WindowStartupLocation="CenterScreen"
         Background="{StaticResource BackgroundDark}"
         Foreground="{StaticResource TextPrimary}"
-        FontFamily="Segoe UI, Poppins, sans-serif"
+        FontFamily="pack://application:,,,/Alpha.Branding;component/Fonts/#Poppins, Segoe UI"
         AllowDrop="True"
         DragEnter="Window_DragEnter"
         DragOver="Window_DragOver"
@@ -62,11 +62,11 @@
                         <TextBlock Text="ALPHA PREMIER"
                                    Foreground="{StaticResource TextPrimary}"
                                    FontSize="20"
-                                   FontWeight="Bold"/>
+                                   FontWeight="SemiBold"/>
                         <TextBlock Text=" | REALTY"
                                    Foreground="{StaticResource GoldLight}"
                                    FontSize="20"
-                                   FontWeight="Bold"/>
+                                   FontWeight="SemiBold"/>
                         <Border Background="{StaticResource GoldSubtle}"
                                 BorderBrush="{StaticResource BorderSubtle}"
                                 BorderThickness="1"
@@ -76,8 +76,8 @@
                                 VerticalAlignment="Center">
                             <TextBlock Text="GROUP OF COMPANIES"
                                        Foreground="{StaticResource GoldLight}"
-                                       FontSize="9"
-                                       FontWeight="Bold"/>
+                                       FontSize="12"
+                                       FontWeight="SemiBold"/>
                         </Border>
                     </StackPanel>
                     <TextBlock Text="Official Property Listing Watermarking &amp; Studio Suite"
@@ -101,7 +101,7 @@
                                        AutomationProperties.AutomationId="SelectionSummaryTextBlock"
                                        Foreground="{StaticResource GoldLight}"
                                        FontSize="12"
-                                       FontWeight="Bold"
+                                       FontWeight="SemiBold"
                                        VerticalAlignment="Center"/>
                         </StackPanel>
                     </Border>
@@ -115,7 +115,7 @@
                 BorderBrush="{StaticResource BorderSubtle}"
                 BorderThickness="1"
                 CornerRadius="12"
-                Padding="22,18"
+                Padding="20,16"
                 Margin="0,0,0,16">
             <StackPanel>
                 <Grid>
@@ -142,15 +142,15 @@
                         <StackPanel VerticalAlignment="Center">
                             <TextBlock Text="FILENAME PREFIX"
                                        Foreground="{StaticResource Gold}"
-                                       FontSize="11"
-                                       FontWeight="Bold"
+                                       FontSize="12"
+                                       FontWeight="SemiBold"
                                        Margin="0,0,0,5"/>
                             <StackPanel Orientation="Horizontal">
                                 <TextBox Text="{Binding Prefix, UpdateSourceTrigger=PropertyChanged}"
                                          AutomationProperties.AutomationId="PrefixTextBox"
                                          AutomationProperties.Name="Filename prefix"
                                          ToolTip="Custom filename prefix for output assets. Special characters are automatically sanitized."
-                                         Width="160"
+                                         Width="176"
                                          IsEnabled="{Binding IsBusy, Converter={StaticResource InverseBooleanConverter}}"/>
                                 <Border Background="{StaticResource GoldSubtle}"
                                         BorderBrush="{StaticResource BorderSubtle}"
@@ -161,11 +161,11 @@
                                         MaxWidth="260"
                                         VerticalAlignment="Center">
                                     <StackPanel Orientation="Horizontal">
-                                        <TextBlock Text="Preview: " Foreground="{StaticResource TextMuted}" FontSize="11"/>
+                                        <TextBlock Text="Preview: " Foreground="{StaticResource TextMuted}" FontSize="12"/>
                                         <TextBlock Text="{Binding PatternPreview}"
                                                    AutomationProperties.AutomationId="PatternPreviewTextBlock"
                                                    Foreground="{StaticResource GoldLight}"
-                                                   FontSize="11"
+                                                   FontSize="12"
                                                    FontWeight="SemiBold"
                                                    TextTrimming="CharacterEllipsis"/>
                                     </StackPanel>
@@ -179,8 +179,8 @@
                         <StackPanel Orientation="Horizontal" Margin="0,0,0,5">
                             <TextBlock Text="BRANDING TEMPLATE"
                                        Foreground="{StaticResource Gold}"
-                                       FontSize="11"
-                                       FontWeight="Bold"
+                                       FontSize="12"
+                                       FontWeight="SemiBold"
                                        VerticalAlignment="Center"/>
                             <Border Background="{StaticResource GoldSubtle}"
                                     BorderBrush="{StaticResource BorderSubtle}"
@@ -192,7 +192,7 @@
                                 <TextBlock Text="{Binding ActiveTemplateAspectRatio}"
                                            AutomationProperties.AutomationId="ActiveTemplateAspectRatioTextBlock"
                                            Foreground="{StaticResource GoldLight}"
-                                           FontSize="10"
+                                           FontSize="12"
                                            FontWeight="SemiBold"/>
                             </Border>
                         </StackPanel>
@@ -216,7 +216,7 @@
                                                     Padding="4,1"
                                                     Margin="6,0,0,0"
                                                     VerticalAlignment="Center">
-                                                <TextBlock Text="OFFICIAL" FontSize="9" FontWeight="Bold" Foreground="{StaticResource GoldLight}"/>
+                                                <TextBlock Text="OFFICIAL" FontSize="12" FontWeight="SemiBold" Foreground="{StaticResource GoldLight}"/>
                                             </Border>
                                         </StackPanel>
                                     </DataTemplate>
@@ -296,7 +296,7 @@
                                            Text="{Binding ApplyStatusHint}"
                                            ToolTip="{Binding ApplyStatusHint}"
                                            AutomationProperties.AutomationId="ApplyStatusHintTextBlock"
-                                           FontSize="11"
+                                           FontSize="12"
                                            FontWeight="SemiBold"
                                            TextTrimming="CharacterEllipsis"
                                            VerticalAlignment="Center">
@@ -387,7 +387,7 @@
                             <ColumnDefinition Width="Auto"/>
                             <ColumnDefinition Width="*"/>
                         </Grid.ColumnDefinitions>
-                        <TextBlock Grid.Column="0" Text="STATUS: " Foreground="{StaticResource Gold}" FontSize="11" FontWeight="Bold" Margin="0,0,6,0"/>
+                        <TextBlock Grid.Column="0" Text="STATUS: " Foreground="{StaticResource Gold}" FontSize="12" FontWeight="SemiBold" Margin="0,0,6,0"/>
                         <TextBlock x:Name="StatusTextBlock"
                                    Grid.Column="1" Text="{Binding Status}"
                                    ToolTip="{Binding Status}"
@@ -471,15 +471,15 @@
                             <TextBlock Text="DROP VIDEOS &amp; PHOTOS HERE TO IMPORT"
                                        Foreground="{StaticResource GoldLight}"
                                        FontSize="13"
-                                       FontWeight="Bold"
+                                       FontWeight="SemiBold"
                                        VerticalAlignment="Center"/>
                         </StackPanel>
                     </Border>
 
                     <TextBlock Text="Alpha Premier Property Branding"
                                Foreground="{StaticResource GoldLight}"
-                               FontSize="22"
-                               FontWeight="Bold"
+                               FontSize="20"
+                               FontWeight="SemiBold"
                                HorizontalAlignment="Center"
                                Margin="0,0,0,8"/>
                     <TextBlock FontSize="13"
@@ -524,8 +524,8 @@
                         Background="{StaticResource SurfaceDark}"
                         BorderBrush="{StaticResource BorderSubtle}"
                         BorderThickness="1"
-                        CornerRadius="10"
-                        Padding="18,10"
+                        CornerRadius="12"
+                        Padding="16,10"
                         Margin="0,0,0,12">
                     <Grid>
                         <Grid.ColumnDefinitions>
@@ -539,7 +539,7 @@
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
                             <Ellipse Grid.Column="0" Width="8" Height="8" Fill="{StaticResource Gold}" Margin="0,0,10,0" VerticalAlignment="Center"/>
-                            <TextBlock Grid.Column="1" VerticalAlignment="Center" FontSize="12" TextTrimming="CharacterEllipsis"><Run Text="SELECTED MEDIA (" Foreground="{StaticResource GoldLight}" FontWeight="Bold"/><Run Text="{Binding SelectedFiles.Count, Mode=OneWay}" Foreground="{StaticResource GoldLight}" FontWeight="Bold"/><Run Text=")" Foreground="{StaticResource GoldLight}" FontWeight="Bold"/></TextBlock>
+                            <TextBlock Grid.Column="1" VerticalAlignment="Center" FontSize="12" TextTrimming="CharacterEllipsis"><Run Text="SELECTED MEDIA (" Foreground="{StaticResource GoldLight}" FontWeight="SemiBold"/><Run Text="{Binding SelectedFiles.Count, Mode=OneWay}" Foreground="{StaticResource GoldLight}" FontWeight="SemiBold"/><Run Text=")" Foreground="{StaticResource GoldLight}" FontWeight="SemiBold"/></TextBlock>
                         </Grid>
 
                         <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
@@ -660,11 +660,11 @@
                                                     HorizontalAlignment="Left"
                                                     VerticalAlignment="Top">
                                                 <StackPanel Orientation="Horizontal">
-                                                    <TextBlock Text="▶ VIDEO" Foreground="{StaticResource GoldLight}" FontSize="10" FontWeight="Bold"/>
+                                                    <TextBlock Text="▶ VIDEO" Foreground="{StaticResource GoldLight}" FontSize="12" FontWeight="SemiBold"/>
                                                     <TextBlock Text="{Binding DurationText, StringFormat=' • {0}'}"
                                                                Visibility="{Binding DurationText, Converter={StaticResource EmptyToVisibilityConverter}}"
                                                                Foreground="{StaticResource TextPrimary}"
-                                                               FontSize="10"
+                                                               FontSize="12"
                                                                FontWeight="SemiBold"/>
                                                 </StackPanel>
                                             </Border>
@@ -678,7 +678,7 @@
                                                     Margin="8"
                                                     HorizontalAlignment="Right"
                                                     VerticalAlignment="Top">
-                                                <TextBlock Text="{Binding CropStatusText}" Foreground="{StaticResource GoldLight}" FontSize="9" FontWeight="Bold"/>
+                                                <TextBlock Text="{Binding CropStatusText}" Foreground="{StaticResource GoldLight}" FontSize="12" FontWeight="SemiBold"/>
                                             </Border>
                                         </Grid>
 
@@ -692,14 +692,14 @@
                                                        Text="{Binding FileName}"
                                                        AutomationProperties.AutomationId="SelectedFileNameTextBlock"
                                                        Foreground="{StaticResource TextPrimary}"
-                                                       FontWeight="Bold"
+                                                       FontWeight="SemiBold"
                                                        FontSize="12"
                                                        TextTrimming="CharacterEllipsis"
                                                        ToolTip="{Binding FilePath}"/>
                                             <TextBlock Grid.Column="1"
                                                        Text="{Binding FileSizeText}"
                                                        Foreground="{StaticResource TextMuted}"
-                                                       FontSize="11"
+                                                       FontSize="12"
                                                        Margin="8,0,0,0"
                                                        VerticalAlignment="Center"/>
                                         </Grid>
@@ -790,7 +790,7 @@
                                                 Padding="10,6"
                                                 Margin="0,0,0,8"
                                                 ToolTip="{Binding PairedPartnerPath}">
-                                            <TextBlock FontSize="11" TextTrimming="CharacterEllipsis"><Run Text="Paired with " Foreground="{StaticResource TextSecondary}"/><Run Text="{Binding PairedPartnerName, Mode=OneWay}" Foreground="{StaticResource GoldLight}" FontWeight="SemiBold"/></TextBlock>
+                                            <TextBlock FontSize="12" TextTrimming="CharacterEllipsis"><Run Text="Paired with " Foreground="{StaticResource TextSecondary}"/><Run Text="{Binding PairedPartnerName, Mode=OneWay}" Foreground="{StaticResource GoldLight}" FontWeight="SemiBold"/></TextBlock>
                                         </Border>
 
                                         <!-- Secondary Actions: Reset & Remove -->
@@ -838,8 +838,8 @@
                         Background="{StaticResource SurfaceDark}"
                         BorderBrush="{StaticResource BorderSubtle}"
                         BorderThickness="1"
-                        CornerRadius="10"
-                        Padding="18,10"
+                        CornerRadius="12"
+                        Padding="16,10"
                         Margin="0,0,0,12">
                     <Grid>
                         <Grid.ColumnDefinitions>
@@ -853,7 +853,7 @@
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
                             <Ellipse Grid.Column="0" Width="8" Height="8" Fill="{StaticResource Gold}" Margin="0,0,10,0" VerticalAlignment="Center"/>
-                            <TextBlock Grid.Column="1" VerticalAlignment="Center" FontSize="12" TextTrimming="CharacterEllipsis"><Run Text="BRANDED ASSETS (" Foreground="{StaticResource GoldLight}" FontWeight="Bold"/><Run Text="{Binding Results.Count, Mode=OneWay}" Foreground="{StaticResource GoldLight}" FontWeight="Bold"/><Run Text=")" Foreground="{StaticResource GoldLight}" FontWeight="Bold"/></TextBlock>
+                            <TextBlock Grid.Column="1" VerticalAlignment="Center" FontSize="12" TextTrimming="CharacterEllipsis"><Run Text="BRANDED ASSETS (" Foreground="{StaticResource GoldLight}" FontWeight="SemiBold"/><Run Text="{Binding Results.Count, Mode=OneWay}" Foreground="{StaticResource GoldLight}" FontWeight="SemiBold"/><Run Text=")" Foreground="{StaticResource GoldLight}" FontWeight="SemiBold"/></TextBlock>
                         </Grid>
 
                         <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
@@ -919,11 +919,11 @@
                                                     HorizontalAlignment="Left"
                                                     VerticalAlignment="Top">
                                                 <StackPanel Orientation="Horizontal">
-                                                    <TextBlock Text="▶ VIDEO" Foreground="{StaticResource GoldLight}" FontSize="10" FontWeight="Bold"/>
+                                                    <TextBlock Text="▶ VIDEO" Foreground="{StaticResource GoldLight}" FontSize="12" FontWeight="SemiBold"/>
                                                     <TextBlock Text="{Binding DurationText, StringFormat=' • {0}'}"
                                                                Visibility="{Binding DurationText, Converter={StaticResource EmptyToVisibilityConverter}}"
                                                                Foreground="{StaticResource TextPrimary}"
-                                                               FontSize="10"
+                                                               FontSize="12"
                                                                FontWeight="SemiBold"/>
                                                 </StackPanel>
                                             </Border>
@@ -938,7 +938,7 @@
                                                     Margin="8"
                                                     HorizontalAlignment="Right"
                                                     VerticalAlignment="Top">
-                                                <TextBlock Text="CROPPED" Foreground="{StaticResource GoldLight}" FontSize="9" FontWeight="Bold"/>
+                                                <TextBlock Text="CROPPED" Foreground="{StaticResource GoldLight}" FontSize="12" FontWeight="SemiBold"/>
                                             </Border>
                                         </Grid>
 
@@ -947,7 +947,7 @@
                                             <TextBlock Text="{Binding FileName}"
                                                        AutomationProperties.AutomationId="ResultFileNameTextBlock"
                                                        Foreground="{StaticResource GoldLight}"
-                                                       FontWeight="Bold"
+                                                       FontWeight="SemiBold"
                                                        FontSize="12"
                                                        TextTrimming="CharacterEllipsis"
                                                        ToolTip="{Binding FileName}"/>
@@ -1038,7 +1038,7 @@
                 <Border Background="#2A2013"
                         BorderBrush="{StaticResource GoldLight}"
                         BorderThickness="1.5"
-                        CornerRadius="10"
+                        CornerRadius="12"
                         Padding="28,14"
                         HorizontalAlignment="Center"
                         VerticalAlignment="Center">
@@ -1048,7 +1048,7 @@
                         <StackPanel VerticalAlignment="Center">
                             <TextBlock Foreground="{StaticResource GoldLight}"
                                        FontSize="14"
-                                       FontWeight="Bold">
+                                       FontWeight="SemiBold">
                                 <TextBlock.Style>
                                     <Style TargetType="TextBlock">
                                         <Setter Property="Text" Value="DROP PHOTOS &amp; VIDEOS TO ADD THEM"/>

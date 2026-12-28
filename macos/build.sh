@@ -34,6 +34,8 @@ cp Info.plist "$APP/Contents/Info.plist"
 /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $VERSION" -c "Set :CFBundleVersion $VERSION" \
   "$APP/Contents/Info.plist"
 cp "$ASSETS/alpha_branding.png" "$ASSETS/logo_phoenix.png" "$APP/Contents/Resources/"
+mkdir -p "$APP/Contents/Resources/Fonts"
+cp ../src/Alpha.Branding/Fonts/* "$APP/Contents/Resources/Fonts/"
 
 ICONSET="$OBJ/AppIcon.iconset"
 mkdir -p "$ICONSET"

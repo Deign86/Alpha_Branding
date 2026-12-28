@@ -56,10 +56,10 @@ struct CropEditorView: View {
                 Image(nsImage: Theme.logo).resizable().frame(width: 30, height: 30)
                 VStack(alignment: .leading, spacing: 3) {
                     (Text("CROP & ALIGNMENT EDITOR").foregroundColor(Theme.goldLight) + Text(" — \(request.title)"))
-                        .font(.system(size: 14, weight: .bold))
+                        .font(Theme.font(14, .semibold))
                         .lineLimit(1)
                     Text("Drag the photo to position • Scroll or pinch to zoom • The frame overlay shows the final output")
-                        .font(.system(size: 11))
+                        .font(Theme.font(12))
                         .foregroundStyle(Theme.textMuted)
                 }
                 Spacer()
@@ -95,7 +95,7 @@ struct CropEditorView: View {
                 Spacer()
                 (Text("PAN: ").foregroundColor(Theme.textMuted)
                     + Text("X: \(Int(crop.panX.rounded())) px  Y: \(Int(crop.panY.rounded())) px").foregroundColor(Theme.goldLight))
-                    .font(.system(size: 11, weight: .bold).monospacedDigit())
+                    .font(Theme.font(12, .semibold).monospacedDigit())
             }
             .panel(padding: 12)
 
@@ -111,14 +111,14 @@ struct CropEditorView: View {
                 Button("CLEAR MARKS") { clearStrokes() }.studioButton().disabled(crop.strokes.isEmpty)
                 Spacer()
                 Text(pixelateMode ? "Pixelate marks are burned into the export" : "Arrow keys nudge • Shift for bigger steps")
-                    .font(.system(size: 11))
+                    .font(Theme.font(12))
                     .foregroundStyle(Theme.textMuted)
             }
             .panel(padding: 12)
 
             HStack {
                 Text("Esc cancels • Return saves • ⌘Z undoes the last mark")
-                    .font(.system(size: 11))
+                    .font(Theme.font(12))
                     .foregroundStyle(Theme.textMuted)
                 Spacer()
                 Button("CANCEL") { dismiss() }

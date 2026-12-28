@@ -45,28 +45,28 @@ public static class MarkdownRenderer
             if (trimmedStart.StartsWith("#### "))
             {
                 var headerText = trimmedStart[5..].Trim();
-                var tb = CreateTextBlock(headerText, fontSize: 12, fontWeight: FontWeights.Bold, foreground: goldBrush, margin: new Thickness(0, 8, 0, 4), textPrimaryBrush, goldLightBrush);
+                var tb = CreateTextBlock(headerText, fontSize: 12, fontWeight: FontWeights.SemiBold, foreground: goldBrush, margin: new Thickness(0, 8, 0, 4), textPrimaryBrush, goldLightBrush);
                 targetContainer.Children.Add(tb);
                 continue;
             }
             if (trimmedStart.StartsWith("### "))
             {
                 var headerText = trimmedStart[4..].Trim();
-                var tb = CreateTextBlock(headerText, fontSize: 13, fontWeight: FontWeights.Bold, foreground: goldBrush, margin: new Thickness(0, 10, 0, 4), textPrimaryBrush, goldLightBrush);
+                var tb = CreateTextBlock(headerText, fontSize: 13, fontWeight: FontWeights.SemiBold, foreground: goldBrush, margin: new Thickness(0, 10, 0, 4), textPrimaryBrush, goldLightBrush);
                 targetContainer.Children.Add(tb);
                 continue;
             }
             if (trimmedStart.StartsWith("## "))
             {
                 var headerText = trimmedStart[3..].Trim();
-                var tb = CreateTextBlock(headerText, fontSize: 14, fontWeight: FontWeights.Bold, foreground: goldLightBrush, margin: new Thickness(0, 12, 0, 5), textPrimaryBrush, goldLightBrush);
+                var tb = CreateTextBlock(headerText, fontSize: 14, fontWeight: FontWeights.SemiBold, foreground: goldLightBrush, margin: new Thickness(0, 12, 0, 5), textPrimaryBrush, goldLightBrush);
                 targetContainer.Children.Add(tb);
                 continue;
             }
             if (trimmedStart.StartsWith("# "))
             {
                 var headerText = trimmedStart[2..].Trim();
-                var tb = CreateTextBlock(headerText, fontSize: 15, fontWeight: FontWeights.Bold, foreground: textPrimaryBrush, margin: new Thickness(0, 14, 0, 6), textPrimaryBrush, goldLightBrush);
+                var tb = CreateTextBlock(headerText, fontSize: 16, fontWeight: FontWeights.SemiBold, foreground: textPrimaryBrush, margin: new Thickness(0, 14, 0, 6), textPrimaryBrush, goldLightBrush);
                 targetContainer.Children.Add(tb);
                 continue;
             }
@@ -88,7 +88,7 @@ public static class MarkdownRenderer
                     Text = "•",
                     Foreground = goldLightBrush,
                     FontSize = 13,
-                    FontWeight = FontWeights.Bold,
+                    FontWeight = FontWeights.SemiBold,
                     Margin = new Thickness(4, 0, 8, 0),
                     VerticalAlignment = VerticalAlignment.Top
                 };
