@@ -28,7 +28,7 @@ struct MainView: View {
         .background(Theme.background)
         .overlay {
             if model.isDragOver {
-                RoundedRectangle(cornerRadius: 16)
+                RoundedRectangle(cornerRadius: 12)
                     .strokeBorder(Theme.gold, style: StrokeStyle(lineWidth: 3, dash: [10, 6]))
                     .padding(8)
                     .allowsHitTesting(false)
@@ -408,7 +408,7 @@ private struct EmptyState: View {
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 70)
-        .background(RoundedRectangle(cornerRadius: 14).fill(Theme.surface))
-        .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.border, style: StrokeStyle(lineWidth: 1.5, dash: [8, 6])))
+        .background(RoundedRectangle(cornerRadius: 12).fill(Theme.surface))
+        .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(Theme.border, style: StrokeStyle(lineWidth: 1.5, dash: [8, 6])))
     }
 }

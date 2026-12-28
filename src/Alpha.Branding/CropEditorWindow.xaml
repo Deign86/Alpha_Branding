@@ -29,7 +29,7 @@
                 BorderBrush="{StaticResource BorderSubtle}"
                 BorderThickness="1"
                 CornerRadius="12"
-                Padding="18,12"
+                Padding="16,12"
                 Margin="0,0,0,12">
             <Grid>
                 <Grid.ColumnDefinitions>
@@ -199,7 +199,7 @@
                 Background="{StaticResource SurfaceDark}"
                 BorderBrush="{StaticResource BorderSubtle}"
                 BorderThickness="1"
-                CornerRadius="10"
+                CornerRadius="12"
                 Padding="16,6"
                 Margin="0,0,0,12">
             <WrapPanel Orientation="Horizontal">
@@ -369,7 +369,7 @@
                 BorderBrush="{StaticResource BorderSubtle}"
                 BorderThickness="1"
                 CornerRadius="12"
-                Padding="18,12">
+                Padding="16,12">
             <Grid>
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="*"/>

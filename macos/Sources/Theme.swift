@@ -54,8 +54,8 @@ struct StudioButtonStyle: ButtonStyle {
 extension View {
     func panel(padding: CGFloat = 18) -> some View {
         self.padding(padding)
-            .background(RoundedRectangle(cornerRadius: 14).fill(Theme.surface))
-            .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.border))
+            .background(RoundedRectangle(cornerRadius: 12).fill(Theme.surface))
+            .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(Theme.border))
     }
 
     func studioButton(_ kind: StudioButtonStyle.Kind = .secondary, fill: Bool = false, selected: Bool = false) -> some View {

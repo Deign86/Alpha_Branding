@@ -28,7 +28,7 @@ struct PreviewView: View {
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .background(Theme.input)
-                .clipShape(RoundedRectangle(cornerRadius: 10))
+                .clipShape(RoundedRectangle(cornerRadius: 12))
                 HStack {
                     Button("‹ PREVIOUS") { step(-1) }
                         .studioButton()
