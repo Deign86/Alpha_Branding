@@ -13,8 +13,8 @@ struct PreviewView: View {
             if let index {
                 let result = model.results[index]
                 HStack(spacing: 12) {
-                    Text(result.fileName).font(.system(size: 14, weight: .bold)).foregroundStyle(Theme.goldLight)
-                    Text("\(index + 1) of \(model.results.count)").font(.system(size: 12)).foregroundStyle(Theme.textMuted)
+                    Text(result.fileName).font(Theme.font(14, .semibold)).foregroundStyle(Theme.goldLight)
+                    Text("\(index + 1) of \(model.results.count)").font(Theme.font(12)).foregroundStyle(Theme.textMuted)
                     Spacer()
                     Button("SAVE") { Task { await model.save(result.id) } }.studioButton().disabled(model.isBusy)
                     Button("CLOSE") { dismiss() }.studioButton().keyboardShortcut(.cancelAction)

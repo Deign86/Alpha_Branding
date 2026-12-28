@@ -7,7 +7,7 @@
         WindowStartupLocation="CenterOwner"
         Background="{StaticResource BackgroundDark}"
         Foreground="{StaticResource TextPrimary}"
-        FontFamily="Segoe UI, Poppins, sans-serif"
+        FontFamily="pack://application:,,,/Fonts/#Poppins, Segoe UI"
         TextOptions.TextFormattingMode="Display"
         KeyDown="Window_KeyDown">
 
@@ -53,7 +53,7 @@
                     <TextBlock Text="CROP &amp; ALIGNMENT EDITOR —"
                                Foreground="{StaticResource GoldLight}"
                                FontSize="13"
-                               FontWeight="Bold"/>
+                               FontWeight="SemiBold"/>
                     <TextBlock x:Name="ItemTitleTextBlock"
                                Grid.Column="1"
                                Margin="6,0,0,0"
@@ -100,8 +100,8 @@
                         <TextBlock x:Name="CanvasDimensionsTextBlock"
                                    Text="{Binding TargetDimensionsText}"
                                    Foreground="{StaticResource GoldLight}"
-                                   FontSize="11"
-                                   FontWeight="Bold"/>
+                                   FontSize="12"
+                                   FontWeight="SemiBold"/>
                     </Border>
                 </StackPanel>
             </Grid>
@@ -228,8 +228,8 @@
 
                     <TextBlock Text="SIZE:"
                                Foreground="{StaticResource Gold}"
-                               FontSize="11"
-                               FontWeight="Bold"
+                               FontSize="12"
+                               FontWeight="SemiBold"
                                VerticalAlignment="Center"
                                Margin="0,0,8,0"/>
 
@@ -266,8 +266,8 @@
                 <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,4,24,4">
                     <TextBlock Text="ZOOM:"
                                Foreground="{StaticResource Gold}"
-                               FontSize="11"
-                               FontWeight="Bold"
+                               FontSize="12"
+                               FontWeight="SemiBold"
                                VerticalAlignment="Center"
                                Margin="0,0,10,0"/>
 
@@ -319,8 +319,8 @@
                                    Typography.NumeralAlignment="Tabular"
                                    Text="{Binding ActiveCrop.ZoomPercentageText}"
                                    Foreground="{StaticResource GoldLight}"
-                                   FontSize="11"
-                                   FontWeight="Bold"
+                                   FontSize="12"
+                                   FontWeight="SemiBold"
                                    Width="42"
                                    TextAlignment="Center"/>
                     </Border>
@@ -380,19 +380,19 @@
                     <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
                         <TextBlock Text="OFFSET:"
                                    Foreground="{StaticResource Gold}"
-                                   FontSize="11"
-                                   FontWeight="Bold"
+                                   FontSize="12"
+                                   FontWeight="SemiBold"
                                    Margin="0,0,6,0"/>
                         <TextBlock x:Name="PanCoordinatesTextBlock"
                                    AutomationProperties.AutomationId="PanCoordinatesTextBlock"
                                    Typography.NumeralAlignment="Tabular"
                                    Text="{Binding PanCoordinatesText}"
                                    Foreground="{StaticResource GoldLight}"
-                                   FontSize="11"
+                                   FontSize="12"
                                    FontWeight="SemiBold"/>
                     </StackPanel>
                     <TextBlock AutomationProperties.AutomationId="CropEditorHintTextBlock"
-                               FontSize="11"
+                               FontSize="12"
                                Foreground="{StaticResource TextSecondary}"
                                TextWrapping="Wrap">
                         <TextBlock.Style>

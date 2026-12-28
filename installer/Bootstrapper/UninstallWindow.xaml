@@ -7,7 +7,7 @@
         ResizeMode="NoResize"
         Background="{StaticResource BackgroundDark}"
         Foreground="{StaticResource TextPrimary}"
-        FontFamily="Segoe UI, Poppins, sans-serif">
+        FontFamily="pack://application:,,,/Fonts/#Poppins, Segoe UI">
     <Grid Margin="24">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
@@ -35,7 +35,7 @@
                        VerticalAlignment="Center"
                        RenderOptions.BitmapScalingMode="HighQuality"/>
                 <StackPanel Grid.Column="1" VerticalAlignment="Center">
-                    <TextBlock Text="Alpha Premier | Group of Companies" Foreground="{StaticResource TextPrimary}" FontSize="16" FontWeight="Bold"/>
+                    <TextBlock Text="Alpha Premier | Group of Companies" Foreground="{StaticResource TextPrimary}" FontSize="16" FontWeight="SemiBold"/>
                     <TextBlock Text="Property Branding Studio — Uninstaller" Foreground="{StaticResource Gold}" FontSize="12" FontWeight="SemiBold"/>
                 </StackPanel>
             </Grid>
@@ -45,28 +45,28 @@
         <Grid Grid.Row="1" Margin="0,0,0,16">
             <!-- Ready View -->
             <StackPanel x:Name="ReadyPanel" Visibility="Visible" VerticalAlignment="Center">
-                <TextBlock Text="Uninstall Confirmation" FontSize="15" FontWeight="Bold" Margin="0,0,0,8"/>
+                <TextBlock Text="Uninstall Confirmation" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,8"/>
                 <TextBlock Text="Are you sure you want to completely remove Alpha Premier Realty Branding Studio and all of its components from your computer?"
                            TextWrapping="Wrap" Foreground="{StaticResource TextSecondary}" Margin="0,0,0,8" LineHeight="20"/>
             </StackPanel>
 
             <!-- Uninstalling View -->
             <StackPanel x:Name="UninstallingPanel" Visibility="Collapsed" VerticalAlignment="Center">
-                <TextBlock Text="Uninstalling..." FontSize="15" FontWeight="Bold" Margin="0,0,0,16"/>
+                <TextBlock Text="Uninstalling..." FontSize="16" FontWeight="SemiBold" Margin="0,0,0,16"/>
                 <ProgressBar x:Name="UninstallProgressBar" Value="0" Maximum="100" Height="8" Margin="0,0,0,12"/>
                 <TextBlock x:Name="TxtStatus" Text="Removing application components..." Foreground="{StaticResource GoldLight}" FontSize="13"/>
             </StackPanel>
 
             <!-- Finished View -->
             <StackPanel x:Name="FinishedPanel" Visibility="Collapsed" VerticalAlignment="Center">
-                <TextBlock Text="Uninstallation Complete" Foreground="{StaticResource GoldLight}" FontSize="16" FontWeight="Bold" Margin="0,0,0,8"/>
+                <TextBlock Text="Uninstallation Complete" Foreground="{StaticResource GoldLight}" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,8"/>
                 <TextBlock Text="Alpha Premier Realty Branding Studio was successfully removed from your computer."
                            TextWrapping="Wrap" Foreground="{StaticResource TextSecondary}" Margin="0,0,0,8" LineHeight="20"/>
             </StackPanel>
 
             <!-- Error View -->
             <StackPanel x:Name="ErrorPanel" Visibility="Collapsed" VerticalAlignment="Center">
-                <TextBlock Text="Uninstallation Failed" Foreground="#EF4444" FontSize="15" FontWeight="Bold" Margin="0,0,0,8"/>
+                <TextBlock Text="Uninstallation Failed" Foreground="#EF4444" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,8"/>
                 <Border Background="#2B1A1A" BorderBrush="#7F1D1D" BorderThickness="1" CornerRadius="8" Padding="12" Margin="0,0,0,8">
                     <TextBlock x:Name="TxtErrorMessage" TextWrapping="Wrap" Foreground="#FCA5A5" FontSize="12"/>
                 </Border>

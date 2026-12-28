@@ -15,6 +15,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Resource Include="..\..\src\Alpha.Branding\Fonts\*.ttf" Link="Fonts\%(Filename)%(Extension)" />
     <Resource Include="Assets\app.ico" />
     <Resource Include="Assets\logo_phoenix.png" />
     <Resource Include="Assets\logo w name.png" />

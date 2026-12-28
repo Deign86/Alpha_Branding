@@ -131,7 +131,7 @@
             <Setter Property="BorderThickness" Value="1"/>
             <Setter Property="Padding" Value="20,10"/>
             <Setter Property="FontSize" Value="13"/>
-            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
             <Setter Property="Cursor" Value="Hand"/>
             <Setter Property="SnapsToDevicePixels" Value="True"/>
             <Setter Property="FocusVisualStyle" Value="{StaticResource FocusRing}"/>
@@ -207,7 +207,7 @@
         <Style x:Key="SmallActionButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
             <Setter Property="Padding" Value="10,5"/>
             <Setter Property="MinHeight" Value="32"/>
-            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="FontSize" Value="12"/>
             <Setter Property="FontWeight" Value="SemiBold"/>
             <Setter Property="Background" Value="{StaticResource SurfaceElevated}"/>
             <Setter Property="BorderBrush" Value="{StaticResource BorderSubtle}"/>
@@ -223,7 +223,7 @@
             <Setter Property="BorderThickness" Value="1"/>
             <Setter Property="Padding" Value="10,5"/>
             <Setter Property="MinHeight" Value="32"/>
-            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="FontSize" Value="12"/>
             <Setter Property="FontWeight" Value="SemiBold"/>
             <Setter Property="Cursor" Value="Hand"/>
             <Setter Property="SnapsToDevicePixels" Value="True"/>
@@ -253,7 +253,7 @@
                                 <Setter TargetName="border" Property="Background" Value="{StaticResource GoldSubtle}"/>
                                 <Setter TargetName="border" Property="BorderBrush" Value="{StaticResource Gold}"/>
                                 <Setter Property="Foreground" Value="{StaticResource GoldLight}"/>
-                                <Setter Property="FontWeight" Value="Bold"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
                             </Trigger>
                             <Trigger Property="IsEnabled" Value="False">
                                 <Setter Property="Opacity" Value="0.35"/>
@@ -303,7 +303,7 @@
         <!-- Small Gold Action Button Style -->
         <Style x:Key="SmallGoldButton" TargetType="Button" BasedOn="{StaticResource PrimaryButton}">
             <Setter Property="Padding" Value="12,5"/>
-            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="FontSize" Value="12"/>
         </Style>
 
 
@@ -538,7 +538,7 @@
                                            Text="{TemplateBinding InputGestureText}"
                                            Foreground="{StaticResource TextMuted}"
                                            Margin="20,0,0,0"
-                                           FontSize="11"
+                                           FontSize="12"
                                            VerticalAlignment="Center"/>
                             </Grid>
                         </Border>

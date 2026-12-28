@@ -22,6 +22,12 @@ enum Theme {
     static let textMuted = Color(hex: 0x9096A5)
     static let goldGradient = LinearGradient(colors: [goldLight, goldDark], startPoint: .topLeading, endPoint: .bottomTrailing)
 
+    /// Poppins, the typeface of every APG app, built into the app (Contents/Resources/Fonts).
+    /// Six sizes: 12 for notes and labels, 13 for tables and buttons, 14 for text, 16 for headings, 20 for a title, 28 for a figure.
+    static func font(_ size: CGFloat, _ weight: Font.Weight = .regular) -> Font {
+        .custom(weight == .semibold ? "Poppins-SemiBold" : weight == .medium ? "Poppins-Medium" : "Poppins-Regular", fixedSize: size)
+    }
+
     static let logo = NSImage(named: "logo_phoenix") ?? NSImage()
 }
 
@@ -36,7 +42,7 @@ struct StudioButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         let gold = kind != .secondary || selected
         configuration.label
-            .font(.system(size: kind == .secondary ? 11 : 13, weight: .bold))
+            .font(Theme.font(kind == .secondary ? 12 : 13, .semibold))
             .lineLimit(1)
             .padding(.horizontal, kind == .hero ? 22 : kind == .primary ? 18 : 10)
             .padding(.vertical, kind == .hero ? 22 : kind == .primary ? 10 : 6)
@@ -68,7 +74,7 @@ struct FieldLabel: View {
     init(_ text: String) { self.text = text }
 
     var body: some View {
-        Text(text).font(.system(size: 11, weight: .bold)).foregroundStyle(Theme.gold).tracking(0.5)
+        Text(text).font(Theme.font(12, .semibold)).foregroundStyle(Theme.gold).tracking(0.5)
     }
 }
 
@@ -78,7 +84,7 @@ struct Badge: View {
 
     var body: some View {
         Text(text)
-            .font(.system(size: 10, weight: .bold))
+            .font(Theme.font(12, .semibold))
             .foregroundStyle(Theme.goldLight)
             .padding(.horizontal, 8)
             .padding(.vertical, 3)

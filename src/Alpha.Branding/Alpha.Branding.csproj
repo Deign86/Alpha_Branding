@@ -16,6 +16,8 @@
     <PackageReference Include="Magick.NET-Q8-x64" Version="14.17.1" />
   </ItemGroup>
   <ItemGroup>
+    <!-- The app's own typeface, built in so nothing needs installing (SIL Open Font License, Fonts\OFL-Poppins.txt). -->
+    <Resource Include="Fonts\*.ttf" />
     <Resource Include="Assets\app.ico" />
     <Resource Include="Assets\logo_phoenix.png" />
     <Resource Include="Assets\logo w name.png" />

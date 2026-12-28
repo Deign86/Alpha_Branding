@@ -10,7 +10,7 @@
         ShowInTaskbar="False"
         Background="{StaticResource BackgroundDark}"
         Foreground="{StaticResource TextPrimary}"
-        FontFamily="Segoe UI, Poppins, sans-serif">
+        FontFamily="pack://application:,,,/Fonts/#Poppins, Segoe UI">
 
     <Border Background="{StaticResource SurfaceDark}"
             BorderBrush="{StaticResource BorderSubtle}"
@@ -39,11 +39,11 @@
                                Text="Start a new branding session?"
                                AutomationProperties.AutomationId="ConfirmationTitleTextBlock"
                                Foreground="{StaticResource TextPrimary}"
-                               FontSize="17"
-                               FontWeight="Bold"/>
+                               FontSize="16"
+                               FontWeight="SemiBold"/>
                     <TextBlock Text="Alpha Premier Realty • Session Protection"
                                Foreground="{StaticResource Gold}"
-                               FontSize="11"
+                               FontSize="12"
                                FontWeight="SemiBold"
                                Margin="0,2,0,0"/>
                 </StackPanel>

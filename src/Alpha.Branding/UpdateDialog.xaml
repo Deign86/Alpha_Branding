@@ -8,7 +8,7 @@
         ShowInTaskbar="False"
         Background="{StaticResource BackgroundDark}"
         Foreground="{StaticResource TextPrimary}"
-        FontFamily="Segoe UI, Poppins, sans-serif">
+        FontFamily="pack://application:,,,/Fonts/#Poppins, Segoe UI">
 
     <Border Background="{StaticResource SurfaceDark}"
             BorderBrush="{StaticResource BorderSubtle}"
@@ -50,7 +50,7 @@
                                    AutomationProperties.AutomationId="UpdateAvailableHeaderTextBlock"
                                    Foreground="{StaticResource TextPrimary}"
                                    FontSize="16"
-                                   FontWeight="Bold"/>
+                                   FontWeight="SemiBold"/>
                         <Border Background="{StaticResource GoldSubtle}"
                                 BorderBrush="{StaticResource Gold}"
                                 BorderThickness="1"
@@ -63,8 +63,8 @@
                                        Typography.NumeralAlignment="Tabular"
                                        Text="v1.8.0"
                                        Foreground="{StaticResource GoldLight}"
-                                       FontSize="11"
-                                       FontWeight="Bold"/>
+                                       FontSize="12"
+                                       FontWeight="SemiBold"/>
                         </Border>
                     </StackPanel>
                     <TextBlock x:Name="ReleaseTitleTextBlock"
@@ -90,13 +90,13 @@
                                     Typography.NumeralAlignment="Tabular"
                                    Text="Current: v1.7.0"
                                    Foreground="{StaticResource TextMuted}"
-                                   FontSize="11"
+                                   FontSize="12"
                                    HorizontalAlignment="Right"/>
                         <TextBlock x:Name="PublishedDateTextBlock"
                                    AutomationProperties.AutomationId="PublishedDateTextBlock"
                                    Text="Released: Today"
                                    Foreground="{StaticResource TextSecondary}"
-                                   FontSize="11"
+                                   FontSize="12"
                                    HorizontalAlignment="Right"
                                    Margin="0,2,0,0"/>
                     </StackPanel>
@@ -120,8 +120,8 @@
                     <TextBlock Grid.Row="0"
                                Text="RELEASE NOTES &amp; CHANGELOG"
                                Foreground="{StaticResource Gold}"
-                               FontSize="11"
-                               FontWeight="Bold"
+                               FontSize="12"
+                               FontWeight="SemiBold"
                                Margin="0,0,0,8"/>
 
                     <ScrollViewer Grid.Row="1"
@@ -154,7 +154,7 @@
                                    Text="0%"
                                    Foreground="{StaticResource GoldLight}"
                                    FontSize="12"
-                                   FontWeight="Bold"
+                                   FontWeight="SemiBold"
                                    HorizontalAlignment="Right"/>
                     </Grid>
                     <ProgressBar x:Name="DownloadProgressBar"

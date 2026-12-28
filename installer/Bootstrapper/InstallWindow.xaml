@@ -7,7 +7,7 @@
         ResizeMode="NoResize"
         Background="{StaticResource BackgroundDark}"
         Foreground="{StaticResource TextPrimary}"
-        FontFamily="Segoe UI, Poppins, sans-serif">
+        FontFamily="pack://application:,,,/Fonts/#Poppins, Segoe UI">
     <Grid Margin="24">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
@@ -35,7 +35,7 @@
                        VerticalAlignment="Center"
                        RenderOptions.BitmapScalingMode="HighQuality"/>
                 <StackPanel Grid.Column="1" VerticalAlignment="Center">
-                    <TextBlock Text="Alpha Premier | Group of Companies" Foreground="{StaticResource TextPrimary}" FontSize="16" FontWeight="Bold"/>
+                    <TextBlock Text="Alpha Premier | Group of Companies" Foreground="{StaticResource TextPrimary}" FontSize="16" FontWeight="SemiBold"/>
                     <TextBlock Text="Property Branding Studio — Setup" Foreground="{StaticResource Gold}" FontSize="12" FontWeight="SemiBold"/>
                 </StackPanel>
             </Grid>
@@ -45,11 +45,11 @@
         <Grid Grid.Row="1" Margin="0,0,0,16">
             <!-- Ready View -->
             <StackPanel x:Name="ReadyPanel" Visibility="Visible">
-                <TextBlock Text="Ready to Install" FontSize="16" FontWeight="Bold" Margin="0,0,0,8"/>
+                <TextBlock Text="Ready to Install" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,8"/>
                 <TextBlock Text="This setup will install Alpha Premier Realty Branding Studio on your computer. You do not need administrator privileges."
                            TextWrapping="Wrap" Foreground="{StaticResource TextSecondary}" Margin="0,0,0,16" LineHeight="20"/>
 
-                <TextBlock Text="Destination Folder:" FontWeight="Bold" Foreground="{StaticResource Gold}" FontSize="11" Margin="0,0,0,6"/>
+                <TextBlock Text="Destination Folder:" FontWeight="SemiBold" Foreground="{StaticResource Gold}" FontSize="12" Margin="0,0,0,6"/>
                 <Border Background="{StaticResource SurfaceDark}" BorderBrush="{StaticResource BorderSubtle}" BorderThickness="1" CornerRadius="8" Padding="12,10" Margin="0,0,0,8">
                     <TextBlock x:Name="TxtInstallPath" TextWrapping="Wrap" Foreground="{StaticResource TextPrimary}" FontSize="12"/>
                 </Border>
@@ -59,14 +59,14 @@
 
             <!-- Installing View -->
             <StackPanel x:Name="InstallingPanel" Visibility="Collapsed" VerticalAlignment="Center">
-                <TextBlock Text="Installing Alpha Premier Realty Branding Studio..." FontSize="16" FontWeight="Bold" Margin="0,0,0,16"/>
+                <TextBlock Text="Installing Alpha Premier Realty Branding Studio..." FontSize="16" FontWeight="SemiBold" Margin="0,0,0,16"/>
                 <ProgressBar x:Name="InstallProgressBar" Value="0" Maximum="100" Height="8" Margin="0,0,0,12"/>
                 <TextBlock x:Name="TxtStatus" Text="Extracting application files..." Foreground="{StaticResource GoldLight}" FontSize="13"/>
             </StackPanel>
 
             <!-- Finished View -->
             <StackPanel x:Name="FinishedPanel" Visibility="Collapsed" VerticalAlignment="Center">
-                <TextBlock Text="Installation Completed" Foreground="{StaticResource GoldLight}" FontSize="18" FontWeight="Bold" Margin="0,0,0,8"/>
+                <TextBlock Text="Installation Completed" Foreground="{StaticResource GoldLight}" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,8"/>
                 <TextBlock Text="Alpha Premier Realty Branding Studio has been successfully installed on your computer."
                            TextWrapping="Wrap" Foreground="{StaticResource TextSecondary}" Margin="0,0,0,20" LineHeight="20"/>
 
@@ -77,7 +77,7 @@
 
             <!-- Error View -->
             <StackPanel x:Name="ErrorPanel" Visibility="Collapsed" VerticalAlignment="Center">
-                <TextBlock Text="Installation Encountered an Error" Foreground="#EF4444" FontSize="16" FontWeight="Bold" Margin="0,0,0,8"/>
+                <TextBlock Text="Installation Encountered an Error" Foreground="#EF4444" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,8"/>
                 <Border Background="#2B1A1A" BorderBrush="#7F1D1D" BorderThickness="1" CornerRadius="8" Padding="12" Margin="0,0,0,16">
                     <TextBlock x:Name="TxtErrorMessage" TextWrapping="Wrap" Foreground="#FCA5A5" FontSize="12"/>
                 </Border>
