@@ -10,7 +10,7 @@
         ShowInTaskbar="False"
         Background="{StaticResource BackgroundDark}"
         Foreground="{StaticResource TextPrimary}"
-        FontFamily="pack://application:,,,/Fonts/#Poppins, Segoe UI">
+        FontFamily="pack://application:,,,/Alpha.Branding;component/Fonts/#Poppins, Segoe UI">
 
     <Border Background="{StaticResource SurfaceDark}"
             BorderBrush="{StaticResource BorderSubtle}"

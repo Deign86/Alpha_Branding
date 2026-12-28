@@ -7,7 +7,7 @@
         WindowStartupLocation="CenterOwner"
         Background="{StaticResource BackgroundDark}"
         Foreground="{StaticResource TextPrimary}"
-        FontFamily="pack://application:,,,/Fonts/#Poppins, Segoe UI"
+        FontFamily="pack://application:,,,/Alpha.Branding;component/Fonts/#Poppins, Segoe UI"
         KeyDown="Window_KeyDown"
         Closed="Window_Closed">
 
