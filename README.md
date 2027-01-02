@@ -40,7 +40,7 @@
 
 ## Overview
 
-Alpha Premier Realty Branding Studio is a **high-performance native desktop application for Windows and macOS** designed specifically for real estate media teams, brokers, and photographers. Originally conceived as a lightweight browser tool, it has been fully refactored and engineered into a robust C# / .NET 8 WPF application, with a native SwiftUI Mac app producing identical output. Neither uses a browser shell, Electron, or webview.
+Alpha Premier Realty Branding Studio is a **high-performance native desktop application for Windows and macOS** designed specifically for real estate media teams, brokers, and photographers. Originally conceived as a lightweight browser tool, it has been fully refactored and engineered into a robust C# / .NET 8 WPF application, with a native SwiftUI Mac app producing identical output. Neither uses a browser shell, Electron, or webview. A separate [web version](web/README.md) does the same work in a browser, for phones and computers without the app.
 
 The application applies the official Alpha Premier Realty luxury gold branding frame to listing photos with sub-millisecond precision, preserving aspect ratios and eliminating distortions while giving operators an interactive, non-destructive cropping and alignment canvas.
 

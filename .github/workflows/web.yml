@@ -1,0 +1,53 @@
+name: Web app
+
+# Builds the web version and runs its tests in Chromium. Its host publishes what reaches main, and holds that back until
+# "Web tests" has passed (web/README.md, "Publishing").
+on:
+  # Every pull request, whatever it touches: a required check that never runs leaves its pull request waiting for ever.
+  pull_request:
+  # Every commit on main: the host waits for this check on each one it would publish.
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: web-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  test:
+    name: Web tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - name: Types
+        run: npm run typecheck
+      - name: Engine tests
+        run: npm test
+      - name: Build
+        run: npm run build
+      - name: Chromium
+        run: npx @e2e-dev/web install chromium
+      - name: End-to-end tests
+        run: npm run test:e2e
+      - name: What a failed test saw
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-e2e
+          path: web/.e2e
+          include-hidden-files: true
