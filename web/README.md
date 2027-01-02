@@ -55,14 +55,15 @@ The first time, `npx @e2e-dev/web install chromium`. One file: `npx e2e run e2e/
 
 ## Publishing
 
-It is hosted on Cloudflare, as a Worker named `apg-branding-studio` that only serves files. Set up once:
+It is hosted on Cloudflare, as a Worker named `apg-branding-studio` that only serves files. Cloudflare builds and publishes it from this repository by itself, so no key is kept here. Set up once:
 
 1. On Cloudflare, under **Workers & Pages**, create a Worker with that name from the Hello World template.
-2. Under **Manage Account → Account API Tokens**, create a token with the role **Editor** for that Worker alone. In this repository's **Settings → Secrets and variables → Actions**, keep it as the secret `CLOUDFLARE_API_TOKEN`.
-3. In the same place, add the variable `CLOUDFLARE_ACCOUNT_ID`. Until it is there, nothing is published.
-4. Run the **Web app** workflow on `main`.
-5. On the Worker, under **Settings → Domains & Routes**, add the site's own address as a custom domain.
+2. On the Worker, under **Settings → Build**, connect this repository: branch `main`, root directory `web`, build command `npm run build`, deploy command `npx wrangler deploy`. Turn off builds for other branches, and add the build variable `NODE_VERSION` with the value `22`.
+3. Merge something to `main`. Connecting alone publishes nothing.
+4. On the Worker, under **Settings → Domains & Routes**, add the site's own address as a custom domain.
 
-From then on it updates itself. Each merge to `main` is published once Web tests has passed. A page already open looks for a newer version when it opens and every four hours, and offers it: **Later**, or **Update and restart**. It never restarts by itself.
+From then on it updates itself with each merge to `main`. **Cloudflare does not wait for the tests**, so merge only when **Web tests** has passed on the pull request. Each build, and what went wrong in one, is on the Worker under **Deployments**. To go back to an earlier version, choose it there and roll back.
+
+A page already open looks for a newer version when it opens and every four hours, and offers it: **Later**, or **Update and restart**. It never restarts by itself.
 
 A merge that changes only `web/` publishes no desktop release (`.github/workflows/release.yml`).

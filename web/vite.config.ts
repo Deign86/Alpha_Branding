@@ -1,9 +1,9 @@
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
 
-// Each build has a name: the commit it is made of where GitHub builds it, else the time. It is in the page
+// Each build has a name: the commit it is made of where Cloudflare or GitHub builds it, else the time. It is in the page
 // and in version.json, which a page left open asks for to know whether a newer one is out (src/update.ts).
-const commit = process.env.GITHUB_SHA;
+const commit = process.env.WORKERS_CI_COMMIT_SHA ?? process.env.GITHUB_SHA;
 const build = commit ? commit.slice(0, 7) : Date.now().toString(36);
 
 export default defineConfig({
