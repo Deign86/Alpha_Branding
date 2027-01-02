@@ -1,11 +1,14 @@
 name: Release
 
-# Every pull request merged into main publishes a Windows and Mac release. A v* tag push or a manual
-# run publishes the version it names.
+# Every pull request merged into main publishes a Windows and Mac release, unless it only changes the web
+# version. A v* tag push or a manual run publishes the version it names.
 on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'web/**'
+      - '.github/workflows/web.yml'
     tags:
       - 'v*'
   workflow_dispatch:

@@ -16,6 +16,14 @@
 - Keep its output identical to the Windows app (1200×1000 frame, pairing rules, file naming).
 - Verify changes with `macos/test.sh` and `macos/build.sh`.
 
+## Web version rules
+
+- The web version lives in `web/` (TypeScript, React and a canvas) and was approved in writing by the owner on January 2, 2027. The no-web rules above still hold for the Windows and Mac apps: nothing in `web/` goes into them.
+- Keep its output and wording the same as theirs: the 1200×1000 frame, pairing rules, file naming, framing and pixelate marks. A change to one of these is made in all three.
+- It reuses the logo, template and typeface in `src/Alpha.Branding`; do not copy them.
+- Photos and videos never leave the browser. Do not add a server, a sign-in, analytics or anything that sends them.
+- Verify changes in `web/` with `npm run typecheck`, `npm test`, `npm run build` and `npm run test:e2e`. A new button or flow gets a test in `web/e2e`.
+
 ## Inspect first and avoid slop
 
 - Read relevant code, assets, tests, and nearby conventions before editing.
@@ -29,7 +37,7 @@
 1. Does this need to exist? If not, do not add it.
 2. Reuse an existing implementation before writing another.
 3. Prefer the .NET standard library and WPF/Windows capabilities.
-4. Add a dependency only for a demonstrated need; do not add a web frontend or browser shell.
+4. Add a dependency only for a demonstrated need; do not add a browser shell, or a web frontend other than `web/`.
 5. Prefer deletion and simplification over speculative abstractions.
 
 Do not add unrequested factories, wrappers, configuration layers, or scaffolding for hypothetical needs. Prefer boring, readable C# and XAML.
