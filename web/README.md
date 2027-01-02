@@ -2,7 +2,7 @@
 
 Alpha Branding Studio in an ordinary browser, on a computer, a tablet or a phone. It does what the Windows and Mac apps do, by the same rules: photos and videos in, 1200 × 1000 branded files out.
 
-Everything happens on the device. There is no server and no sign-in, and no photo is ever sent anywhere: `vercel.json` forbids the page to talk to any other address, and `e2e/page.e2e.ts` checks it.
+Everything happens on the device. There is no server and no sign-in, and no photo is ever sent anywhere: `public/_headers` forbids the page to talk to any other address, and `e2e/page.e2e.ts` checks it.
 
 ## What is different from the desktop apps
 
@@ -29,7 +29,8 @@ web/
   src/update.ts        offers a newer version to an open page
   test/                the rules' tests
   e2e/                 end-to-end tests, in Chromium
-  vercel.json          how it is hosted: the build and the headers
+  public/_headers      what the site answers with, such as its content policy
+  wrangler.jsonc       how Cloudflare hosts it
 ```
 
 The logo, template and typeface are the desktop apps' own files in `src/Alpha.Branding`.
@@ -54,12 +55,14 @@ The first time, `npx @e2e-dev/web install chromium`. One file: `npx e2e run e2e/
 
 ## Publishing
 
-Set up once, by someone who owns the repository on GitHub:
+It is hosted on Cloudflare, as a Worker named `apg-branding-studio` that only serves files. Set up once:
 
-1. On Vercel, **Add New → Project**, import this repository, and set **Root Directory** to `web`. Leave "Include files outside the root directory" on. The rest is in `vercel.json`.
-2. Under **Settings → Build and Deployment → Deployment Checks**, add the GitHub check **Web tests**.
-3. Add the site's own address under **Domains**.
+1. On Cloudflare, under **Workers & Pages**, create a Worker with that name from the Hello World template.
+2. Under **Manage Account → Account API Tokens**, create a token with the role **Editor** for that Worker alone. In this repository's **Settings → Secrets and variables → Actions**, keep it as the secret `CLOUDFLARE_API_TOKEN`.
+3. In the same place, add the variable `CLOUDFLARE_ACCOUNT_ID`. Until it is there, nothing is published.
+4. Run the **Web app** workflow on `main`.
+5. On the Worker, under **Settings → Domains & Routes**, add the site's own address as a custom domain.
 
-From then on it updates itself. Each merge to `main` is built, and published once Web tests has passed. A page already open looks for a newer version when it opens and every four hours, and offers it: **Later**, or **Update and restart**. It never restarts by itself.
+From then on it updates itself. Each merge to `main` is published once Web tests has passed. A page already open looks for a newer version when it opens and every four hours, and offers it: **Later**, or **Update and restart**. It never restarts by itself.
 
 A merge that changes only `web/` publishes no desktop release (`.github/workflows/release.yml`).
