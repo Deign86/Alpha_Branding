@@ -1,8 +1,8 @@
 import type { E2EConfig } from 'e2e';
 import { web } from '@e2e-dev/web';
 
-// End-to-end tests of the web version in Chromium (npm run test:e2e), on the built page (npm run build first) with the
-// headers it is published with.
+// End-to-end tests of the web version in Chromium (npm run test:e2e), on the built page (npm run build first) as
+// Cloudflare serves it, headers and all.
 //
 // No model is configured, so tests use exact locators and assertions only.
 //
@@ -25,7 +25,7 @@ export default {
         identity: 'apg-branding-studio-web',
         command: {
           executable: 'npx',
-          args: ['vite', 'preview', '--host', '127.0.0.1', '--strictPort', '--bypass-lock', '--port', '{port}'],
+          args: ['wrangler', 'dev', '--ip', '127.0.0.1', '--port', '{port}', '--inspector-port', '0', '--show-interactive-dev-session=false'],
           log: '.e2e/logs/app.log',
         },
       },
